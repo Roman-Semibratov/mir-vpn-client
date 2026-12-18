@@ -1,0 +1,46 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# --- Окружение ---
+venv/
+.venv/
+env/
+
+# --- Сборка / артефакты ---
+dist/
+build/work/
+*.spec
+*.exe
+*.msi
+*.zip
+*.7z
+
+# --- Ядро и TUN-драйвер (подкладываются вручную, в git не идут) ---
+vendor/*.exe
+vendor/*.dll
+
+# --- Секреты и локальные данные: НИКОГДА не коммитить ---
+secrets/
+*.pfx
+*.p12
+*.key
+*.pem
+sign-config.json
+auth.hash
+config.yaml
+config-*.yaml
+*.secrets
+
+# --- Локальные файлы приложения ---
+ui-state.json
+switch-log.txt
+setup-log.txt
+*.log
+
+# --- Служебное Windows/IDE ---
+Thumbs.db
+Desktop.ini
+.vscode/
+.idea/
